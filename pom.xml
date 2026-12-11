@@ -18,7 +18,7 @@
   <oci.sdk.version>3.103.0</oci.sdk.version>
  </properties>
  <dependencyManagement><dependencies>
-  <dependency><groupId>io.jenkins.tools.bom</groupId><artifactId>bom-${jenkins.baseline}.x</artifactId><version>7401.vf0f166b_7fd69</version><type>pom</type><scope>import</scope></dependency>
+  <dependency><groupId>io.jenkins.tools.bom</groupId><artifactId>bom-${jenkins.baseline}.x</artifactId><version>7499.v83b_a_de8d2a_25</version><type>pom</type><scope>import</scope></dependency>
  </dependencies></dependencyManagement>
  <dependencies>
   <dependency><groupId>io.jenkins.plugins</groupId><artifactId>iac-pipeline-api</artifactId><version>0.1.0-SNAPSHOT</version></dependency>
